@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dog Training</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- header: Titel, Satz und Bild der Hundeschule -->
+        <header>
+            <h1>Dog Training</h1>
+            <p>Training for you and your new best friend.</p>
+            <figure>
+                <img
+                    src="https://placedog.net/400/300?id=8"
+                    alt="Border collie running after a tennis ball"
+                    width="400"
+                    height="300"
+                />
+            </figure>
+        </header>
+
+        <main>
+            <!-- Kursangebot -->
+            <section>
+                <h2>Our Courses</h2>
+                <ul>
+                    <li><strong>Puppy Class:</strong> for puppies up to 6 months</li>
+                    <li><strong>Basic Obedience:</strong> sit, down and walking on the leash</li>
+                    <li><strong>Agility:</strong> sport and fun for active dogs</li>
+                </ul>
+            </section>
+
+            <!-- Anmeldeformular -->
+            <section>
+                <h2>Sign Up</h2>
+                <form>
+                    <fieldset>
+                        <legend>Sign up for a course</legend>
+                        <p>
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" name="name" required />
+                        </p>
+                        <p>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required />
+                        </p>
+                        <p>
+                            <label for="dogname">Your dog's name</label>
+                            <input type="text" id="dogname" name="dogname" required />
+                        </p>
+                        <p>
+                            <label for="course">Course</label>
+                            <select id="course" name="course" required>
+                                <option value="">Choose a course</option>
+                                <option value="puppy">Puppy Class</option>
+                                <option value="basic">Basic Obedience</option>
+                                <option value="agility">Agility</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                        </p>
+                        <button type="submit">Sign up</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p><a href="index.html">Back to Happy Paws</a></p>
+            <p>&copy; 2026 Happy Paws Dog Adoption. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

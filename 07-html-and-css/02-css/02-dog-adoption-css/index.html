@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dog Adoption Agency</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- header: Titel, Slogan und Titelbild -->
+        <header>
+            <h1>Happy Paws Dog Adoption</h1>
+            <p>Find your new best friend today.</p>
+            <figure>
+                <img
+                    src="https://placedog.net/1000/400?id=13"
+                    alt="A happy dog on a leash in the forest"
+                    width="1000"
+                    height="400"
+                />
+            </figure>
+        </header>
+
+        <!-- nav: Sprungmarken auf dieser Seite und Link zur Hundeschule -->
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#why">Why Adopt</a></li>
+                <li><a href="#dogs">Our Dogs</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="training.html">Dog Training</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!-- About Us mit Mission und Vision -->
+            <section id="about">
+                <h2>About Us</h2>
+                <p>
+                    Happy Paws is a small team of dog lovers. We bring dogs from
+                    shelters together with people who are looking for a friend.
+                </p>
+                <h3>Our Mission</h3>
+                <p>We find a loving home for every dog in our care.</p>
+                <h3>Our Vision</h3>
+                <p>No dog should grow old in a shelter.</p>
+            </section>
+
+            <!-- Vorteile als Liste -->
+            <section id="why">
+                <h2>Why Adopt From Us?</h2>
+                <ul>
+                    <li>Comprehensive vet checks for every dog</li>
+                    <li>Behavior training for all dogs</li>
+                    <li>All dogs are vaccinated and microchipped</li>
+                    <li>Free support after the adoption</li>
+                </ul>
+            </section>
+
+            <!-- Galerie: ein Hund pro Bild, jede Karte springt zum Formular -->
+            <section id="dogs">
+                <h2>Meet Our Dogs</h2>
+                <p>Click on a dog to get in touch.</p>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=5" alt="Husky puppy Luna" width="400" height="300" />
+                        <figcaption><strong>Luna</strong>, 3 months. Curious and full of energy.</figcaption>
+                    </figure>
+                </a>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=6" alt="Weimaraner puppy Max" width="400" height="300" />
+                        <figcaption><strong>Max</strong>, 5 months. Shy at first, then very cuddly.</figcaption>
+                    </figure>
+                </a>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=9" alt="Golden dog Bella on a wooden pier" width="400" height="300" />
+                        <figcaption><strong>Bella</strong>, 4 years. Loves water and long walks.</figcaption>
+                    </figure>
+                </a>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=10" alt="Pointer Rocky with his mouth open" width="400" height="300" />
+                        <figcaption><strong>Rocky</strong>, 2 years. Always happy, needs lots of exercise.</figcaption>
+                    </figure>
+                </a>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=12" alt="Small puppy Coco in a cup" width="400" height="300" />
+                        <figcaption><strong>Coco</strong>, 2 months. Small, sweet and a bit cheeky.</figcaption>
+                    </figure>
+                </a>
+
+                <a href="#contact">
+                    <figure>
+                        <img src="https://placedog.net/400/300?id=4" alt="Dog Charlie sleeping on a bed" width="400" height="300" />
+                        <figcaption><strong>Charlie</strong>, 8 years. Calm and loves the sofa.</figcaption>
+                    </figure>
+                </a>
+            </section>
+
+            <!-- Kontaktformular mit Hundeauswahl -->
+            <section id="contact">
+                <h2>Get in Touch</h2>
+                <form>
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required />
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required />
+                    </p>
+                    <p>
+                        <label for="dog">Which dog are you interested in?</label>
+                        <select id="dog" name="dog">
+                            <option value="">Not sure yet</option>
+                            <option value="luna">Luna</option>
+                            <option value="max">Max</option>
+                            <option value="bella">Bella</option>
+                            <option value="rocky">Rocky</option>
+                            <option value="coco">Coco</option>
+                            <option value="charlie">Charlie</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" cols="30"></textarea>
+                    </p>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Happy Paws Dog Adoption. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
