@@ -1,5 +1,10 @@
 /* Styles fuer Happy Paws */
 
+/* Breite inklusive Rand und Innenabstand rechnen */
+* {
+    box-sizing: border-box;
+}
+
 /* Grundschrift, alles mittig */
 body {
     font-family: system-ui;
@@ -96,4 +101,24 @@ button {
 
 button:hover {
     background-color: saddlebrown;
+}
+
+/* Kontaktformular auf der Startseite als Kasten */
+#contact form {
+    max-width: 400px;
+    margin: 1rem auto;
+    padding: 1.5rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#contact form p {
+    margin-bottom: 0.8rem;
+}
+
+/* Bilder schrumpfen mit, wenn das Fenster kleiner wird */
+img {
+    max-width: 100%;
+    height: auto;
 }

@@ -1,0 +1,142 @@
+/* Styles fuer The Coffee Corner */
+
+/* Breite inklusive Rand und Innenabstand rechnen */
+* {
+    box-sizing: border-box;
+}
+
+/* Grundschrift, alles mittig, beige Hintergrund wie Milchkaffee */
+body {
+    font-family: system-ui;
+    text-align: center;
+    background-color: #f5ede3;
+}
+
+/* Titel gross und braun */
+h1 {
+    font-size: 3rem;
+    color: #6f4e37;
+}
+
+/* Zwischenueberschriften braun */
+h2 {
+    color: #6f4e37;
+}
+
+/* Navigation ohne Punkte, etwas groesser */
+nav ul {
+    list-style: none;
+    font-size: 1.2rem;
+}
+
+/* Navigation nebeneinander */
+nav li {
+    display: inline-block;
+    margin: 0 0.8rem;
+}
+
+/* Links schwarz, beim Hovern braun */
+a {
+    color: black;
+}
+
+a:hover {
+    color: #6f4e37;
+}
+
+/* Listenpunkte direkt am Text */
+main ul {
+    list-style-position: inside;
+}
+
+/* Bilder im Rahmen */
+figure {
+    max-width: 600px;
+    margin: 1.5rem auto;
+    padding: 0.8rem;
+    background-color: white;
+    border: 2px solid #6f4e37;
+    border-radius: 10px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Bildnachweis klein und grau */
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #666;
+}
+
+/* Anmeldekasten */
+fieldset {
+    max-width: 400px;
+    margin: 1rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border: 2px solid #6f4e37;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Kastentitel innen statt auf dem Rahmen */
+legend {
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+legend + p {
+    clear: both;
+}
+
+/* Formular schmal und mittig */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Formularfelder untereinander */
+form p {
+    margin-bottom: 0.8rem;
+}
+
+label {
+    display: block;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.4rem;
+}
+
+/* Knopf schwarz, beim Hovern braun */
+button {
+    padding: 0.5rem 1.5rem;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6f4e37;
+}
+
+/* Duenne Linie ueber dem Footer */
+footer {
+    margin-top: 2rem;
+    padding: 1rem;
+    border-top: 1px solid #6f4e37;
+}

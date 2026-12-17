@@ -17,6 +17,7 @@ Meine Uebungen aus dem Kurs "Software Engineering & AI" der WBS Coding School.
 | Ordner | Aufgabe |
 |---|---|
 | 01-michael-jackson-resume-css | HTML/CSS Resume |
+| 02-coffee-shop-website-css | Multi-page Website mit CSS und Barista-Kurs-Seite |
 
 ## Bildnachweis
 Foto Michael Jackson: Zoran Veselinovic, CC BY-SA 2.0, via Wikimedia Commons.

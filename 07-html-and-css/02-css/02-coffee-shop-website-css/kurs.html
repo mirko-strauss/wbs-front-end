@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Coffee Shop | Barista-Kurs</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>The Coffee Corner</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="kurs.html">Barista-Kurs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Barista-Kurse</h2>
+
+                <p>
+                    Lerne in kleinen Gruppen, wie du zu Hause oder im Cafe
+                    richtig guten Kaffee zubereitest.
+                </p>
+
+                <ul>
+                    <li><strong>Espresso-Grundkurs:</strong> Mahlgrad, Menge und Bruehzeit</li>
+                    <li><strong>Milchschaum und Latte Art:</strong> Herz, Tulpe und Rosette</li>
+                    <li><strong>Filterkaffee:</strong> Handfilter, French Press und Chemex</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Anmeldung</h2>
+
+                <form>
+                    <fieldset>
+                        <legend>Melde dich fuer einen Kurs an</legend>
+                        <p>
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required />
+                        </p>
+                        <p>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required />
+                        </p>
+                        <p>
+                            <label for="kurs">Kurs:</label>
+                            <select id="kurs" name="kurs" required>
+                                <option value="">Bitte waehlen</option>
+                                <option value="espresso">Espresso-Grundkurs</option>
+                                <option value="latte-art">Milchschaum und Latte Art</option>
+                                <option value="filter">Filterkaffee</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="nachricht">Nachricht:</label>
+                            <textarea id="nachricht" name="nachricht" rows="4"></textarea>
+                        </p>
+                        <button type="submit">Anmelden</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 The Coffee Corner</p>
+        </footer>
+    </body>
+</html>
