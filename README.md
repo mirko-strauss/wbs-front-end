@@ -10,7 +10,7 @@ Meine Uebungen aus dem Kurs "Software Engineering & AI" der WBS Coding School.
 | 01-michael-jackson-resume | HTML Resume (Lebenslauf Michael Jackson) |
 | 02-michael-jackson-resume-semantic | HTML Resume mit Semantic HTML |
 | 03-dog-adoption | Landing Page (Dog Adoption Agency) |
-| 04-dog-adoption-semantic | Landing Page mit Semantic HTML |
+| 04-dog-adoption-semantic | Landing Page "Happy Paws" mit Semantic HTML und CSS, plus Seite Dog Training |
 | 05-coffee-shop-website-semantic | Multi-page Website (Coffee Shop), direkt semantisch |
 
 ### 02 CSS
