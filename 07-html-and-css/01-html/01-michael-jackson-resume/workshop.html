@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Tanzkurs (Demo)</title>
+    </head>
+    <body>
+        <h1>Tanzkurs (Demo)</h1>
+        <p>Lerne tanzen wie <a href="index.html">Michael Jackson</a>.</p>
+        <!-- Link zurueck zur Hauptseite -->
+        <p>
+            Dies ist ein Beispielformular. Bitte nur erfundene Daten eingeben.
+        </p>
+
+        <form>
+            <!-- form: umschliesst alle Eingabefelder -->
+            <fieldset>
+                <!-- fieldset: Rahmen um die Felder. legend: Titel im Rahmen -->
+                <legend>Anmeldung zum Tanzkurs</legend>
+                <p>
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required />
+                    <!-- label for = id vom Eingabefeld. required: Pflichtfeld -->
+                </p>
+                <p>
+                    <label for="email">E-Mail</label>
+                    <input id="email" name="email" type="email" required />
+                    <!-- type="email": prueft, ob ein @ drin ist -->
+                </p>
+                <p>
+                    <label for="tanz">Welchen Tanz willst du lernen?</label>
+                    <select id="tanz" name="tanz" required>
+                        <option value="">Tanz auswaehlen</option>
+                        <option value="moonwalk">Moonwalk</option>
+                        <option value="robot">Robot</option>
+                        <option value="spin">Spin</option>
+                    </select>
+                    <!-- select: Auswahlliste. option: ein Eintrag -->
+                </p>
+                <p>
+                    <label for="nachricht">Deine Nachricht</label><br />
+                    <textarea id="nachricht" name="nachricht"></textarea>
+                    <!-- textarea: grosses Textfeld -->
+                </p>
+                <button type="submit">Anmelden (Demo)</button>
+            </fieldset>
+        </form>
+    </body>
+</html>

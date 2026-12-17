@@ -1,0 +1,203 @@
+/* Reset: Standard-Abstaende des Browsers entfernen */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui;
+    background-color: #efefef;
+}
+
+/* ===== Header: Name, Intro, Foto ===== */
+header {
+    padding: 2rem 4rem;
+    border-bottom: 2px solid #29213f;
+}
+
+h1 {
+    color: #333333;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 1rem; /* Abstand zum Satz darunter */
+}
+
+header p {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 0 auto 0.5rem; /* auto links/rechts = mittig */
+}
+
+/* Rundes Foto mit schwarzem Rahmen */
+header img {
+    display: block;
+    width: 300px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center 28%; /* Ausschnitt etwas nach oben, damit der Kopf drin ist */
+    border-radius: 50%;
+    border: 4px solid black;
+    filter: grayscale(1);
+    margin: 1rem auto;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: gray;
+}
+
+/* ===== Navigation ===== */
+nav {
+    padding: 1rem 4rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+/* Tanzkurs-Link (letzter Punkt) als Kasten */
+nav li:last-child a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border: 2px solid #333333;
+    border-radius: 6px;
+}
+
+/* ===== Links ===== */
+a {
+    color: inherit;
+    text-decoration: none;
+    font-style: normal;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: hotpink;
+}
+
+/* Links im Inhalt unterstrichen, damit man sie erkennt */
+main a {
+    text-decoration: underline;
+}
+
+/* ===== Hauptinhalt: alles mittig ===== */
+main {
+    margin: 2rem 4rem;
+    text-align: center;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h2 {
+    color: #333333;
+    margin-bottom: 0.5rem;
+}
+
+#career h3 {
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+#skills h3 {
+    color: #333333;
+}
+
+p {
+    max-width: 80ch;
+    margin: 0 auto 0.5rem;
+}
+
+/* Listen: Punkte und Zahlen direkt am Text, damit sie mittig mitwandern */
+main ul,
+main ol {
+    list-style-position: inside;
+}
+
+section li {
+    margin: 0.5rem;
+}
+
+/* ===== Moonwalk-Kasten ===== */
+.moonwalk {
+    max-width: 500px;
+    margin: 2rem auto 0;
+    padding: 1.5rem;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 2rem 4rem;
+    text-align: center;
+}
+
+/* ===== Tanzkurs-Formular (workshop.html) ===== */
+fieldset {
+    max-width: 400px;
+    margin: 1.5rem auto 0;
+    padding: 1.5rem;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    background-color: white;
+    text-align: left;
+}
+
+/* Ueberschrift im Kasten statt auf dem Rahmen: float holt sie nach innen */
+legend {
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+legend + p {
+    clear: both;
+}
+
+/* Beschriftung ueber dem Feld, Felder volle Breite */
+label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.4rem;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+fieldset p {
+    margin-bottom: 1rem;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 0.5rem 1.5rem;
+    border: 2px solid #333333;
+    border-radius: 6px;
+    background-color: #333333;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hotpink;
+    border-color: hotpink;
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<!-- Sagt dem Browser: Das ist modernes HTML -->
+<html lang="de">
+    <head>
+        <!-- head: Infos ueber die Seite, nicht sichtbar -->
+        <meta charset="UTF-8" />
+        <!-- charset: damit Umlaute richtig angezeigt werden -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- viewport: Seite passt sich an Handy-Bildschirme an -->
+        <title>Michael Jackson</title>
+        <!-- title: Text im Browser-Tab -->
+    </head>
+    <body>
+        <!-- body: alles, was man auf der Seite sieht -->
+
+        <h1>Michael Jackson</h1>
+        <!-- h1: Hauptueberschrift, nur einmal pro Seite -->
+        <p>
+            Michael Jackson war ein amerikanischer
+            <strong>Saenger und Taenzer</strong>.
+        </p>
+        <!-- p: Absatz. strong: Text wird fett -->
+
+        <p>
+            <img
+                src="images/mj-1988.jpg"
+                alt="Michael Jackson bei einem Konzert in Wien 1988"
+                width="300"
+            />
+        </p>
+        <!-- img: Bild ohne End-Tag. src = Pfad, alt = Beschreibung, width = Breite -->
+        <p>
+            Foto: Zoran Veselinovic, Lizenz: CC BY-SA 2.0, via Wikimedia Commons
+        </p>
+        <!-- Bildnachweis: Pflicht bei dieser Lizenz -->
+
+        <p>
+            <a href="#background">Background</a><br />
+            <a href="#career">Career</a><br />
+            <a href="workshop.html">Tanzkurs (Demo)</a>
+        </p>
+        <!-- a: Link. # springt zur passenden id. workshop.html: zweite Seite. br: Zeilenumbruch -->
+
+        <h2 id="background">Background</h2>
+        <!-- h2: Unterueberschrift. id: Sprungziel fuer den Link -->
+        <p>
+            Michael Jackson wurde 1958 in Gary, Indiana geboren. Als Kind sang
+            er in der Band <em>The Jackson 5</em>. Er starb 2009 in Los Angeles.
+        </p>
+        <!-- em: Betonung, kursiv -->
+
+        <h2 id="career">Career</h2>
+        <h3>Off the Wall (1979)</h3>
+        <!-- h3: kleinere Ueberschrift unter h2 -->
+        <p>Sein erstes grosses Soloalbum als Erwachsener.</p>
+        <p>
+            <a
+                href="https://www.youtube.com/watch?v=_BfcRjZn6y4"
+                target="_blank"
+                >Video ansehen</a
+            >
+        </p>
+
+        <h3>Thriller (1982)</h3>
+        <p>Eines der meistverkauften Alben aller Zeiten.</p>
+        <p>
+            <a
+                href="https://www.youtube.com/watch?v=4V90AmXnguw"
+                target="_blank"
+                >Video ansehen</a
+            >
+        </p>
+
+        <h3>Bad (1987)</h3>
+        <p>Mit diesem Album ging er auf seine erste Solo-Welttournee.</p>
+        <p>
+            <a
+                href="https://www.youtube.com/watch?v=dsUXAEzaC3Q"
+                target="_blank"
+                >Video ansehen</a
+            >
+        </p>
+        <!-- target="_blank": Link oeffnet sich in einem neuen Tab -->
+
+        <h2>Skills</h2>
+        <ul>
+            <li>Gesang</li>
+            <li>
+                Tanz
+                <ul>
+                    <li>Moonwalk</li>
+                    <li>Robot</li>
+                </ul>
+            </li>
+            <li>Songwriting</li>
+        </ul>
+        <!-- ul: Liste mit Punkten. li: Listenpunkt. ul in li: Unterliste -->
+
+        <h3>Beispiel: Der Moonwalk in 3 Schritten</h3>
+        <ol>
+            <li>Eine Ferse anheben, der andere Fuss bleibt flach.</li>
+            <li>Den flachen Fuss nach hinten gleiten lassen.</li>
+            <li>Fuesse wechseln und wiederholen.</li>
+        </ol>
+        <!-- ol: nummerierte Liste, gut fuer Reihenfolgen -->
+        <p>
+            <a
+                href="https://www.youtube.com/watch?v=EHdctcgVarg"
+                target="_blank"
+                >Video: So geht der Moonwalk</a
+            >
+        </p>
+
+        <p>
+            <a
+                href="https://de.wikipedia.org/wiki/Michael_Jackson"
+                target="_blank"
+                >Read the biography of Michael Jackson</a
+            >
+        </p>
+        <!-- Link zu einer anderen Webseite -->
+        <p><a href="mailto:editor@example.com">Email the site editor</a></p>
+        <!-- mailto: oeffnet das E-Mail-Programm -->
+
+        <footer>
+            <hr />
+            <p>&copy; 2026 Mirko. Schulprojekt, nur HTML.</p>
+        </footer>
+        <!-- footer: Fusszeile. hr: Trennlinie. &copy; = Zeichen © -->
+    </body>
+</html>
