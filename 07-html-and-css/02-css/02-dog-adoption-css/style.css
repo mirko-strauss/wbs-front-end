@@ -122,3 +122,51 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+/* Hunde: Bild links, Steckbrief rechts */
+#dogs a {
+    text-decoration: none;
+}
+
+#dogs figure {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+#dogs figcaption {
+    width: 330px;
+    text-align: left;
+}
+
+/* Name als Ueberschrift des Steckbriefs */
+#dogs strong {
+    display: block;
+    font-size: 1.4rem;
+    color: saddlebrown;
+    text-decoration: underline;
+    margin-bottom: 0.5rem;
+}
+
+/* Steckbrief als Tabelle: links Begriff, rechts Wert */
+#dogs dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.3rem 1rem;
+}
+
+#dogs dt {
+    font-weight: bold;
+}
+
+#dogs dd {
+    margin: 0;
+}
+
+#dogs a:hover strong {
+    color: black;
+}
