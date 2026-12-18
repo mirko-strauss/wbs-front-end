@@ -117,10 +117,12 @@ button:hover {
     margin-bottom: 0.8rem;
 }
 
-/* Bilder schrumpfen mit, wenn das Fenster kleiner wird */
+/* Bilder schrumpfen mit und haben einen dezenten schwarzen Rahmen */
 img {
     max-width: 100%;
     height: auto;
+    border: 2px solid #333;
+    border-radius: 6px;
 }
 
 /* Hunde: Bild links, Steckbrief rechts */
